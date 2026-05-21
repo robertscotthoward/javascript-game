@@ -1,0 +1,35 @@
+# Project Progress: Babylon.js Pacman Game
+
+Total Tasks: 19
+Completed Tasks: 3
+
+### Task: Initialize Engine & Scene
+- Added inline `<script>` block after CDN tags in `index.html`.
+- `new BABYLON.Engine(canvas, true)` wired to `#renderCanvas`.
+- Scene created with black `clearColor`.
+- `FreeCamera` positioned at `(0, 20, 0)`, targeting origin.
+- `HemisphericLight` added at intensity 0.9.
+- `engine.runRenderLoop(() => scene.render())` started.
+- `window resize` event calls `engine.resize()`.
+- All 7 validation checks pass.
+
+---
+
+## Completed
+
+### Task: Add CDN Scripts
+- Added Babylon.js 6.45.0 CDN script tag: `https://cdn.babylonjs.com/6.45.0/babylon.js`
+- Added babylonjs-loaders 6.45.0 CDN script tag: `https://cdn.babylonjs.com/6.45.0/loaders/babylonjs.loaders.min.js`
+- Both `<script>` tags placed inside `<body>` after `<canvas>`, before any game script.
+- All 8 validation checks pass.
+
+
+
+### Task: Create index.html
+- Created `index.html` with `<canvas id="renderCanvas">` element.
+- Canvas styled to fill the full viewport via `width: 100%; height: 100%`.
+- `html, body` set to `width/height: 100%` with `overflow: hidden` and black background.
+- `touch-action: none` added to canvas for Babylon.js pointer event compatibility.
+- All structural checks pass (DOCTYPE, charset, viewport meta, canvas selector, overflow).
+
+---
